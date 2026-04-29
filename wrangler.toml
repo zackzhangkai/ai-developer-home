@@ -1,0 +1,15 @@
+name = "ai-developer-home"
+compatibility_date = "2024-09-19"
+pages_build_output_dir = ".opennext"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-developer-home-db"
+database_id = "4CF032A1-463F-43E6-B1F3-1062156AA974"
+
+[[kv_namespaces]]
+binding = "NEXTBB_KV"
+id = "EF7EFC3D-4327-4152-BBFA-0A4074C1BB66"
+
+[env.production]
+name = "ai-developer-home"
